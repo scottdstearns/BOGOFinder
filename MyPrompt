@@ -1,0 +1,93 @@
+Vision & Users:
+Problem: Thrify shoppers who want the best deals to save on groceries want to know where to buy things that are going to help them save. Then they can tell walmart or instacart what deals they want. You can propose an elevator pitch and I will work on that with you to refine it. Examples are not available that I know of, but I don't want to go to instacart or walmart or individual sites to find and curate the best deals. Example use case: Create an website which notifies me via email at naokostearns1010@gmail.com which Publix grocery stores have BOGOs ongoing. Look only in stores within 6 miles of 3050 Cirrus Drive, Cocoa FL 32926. Items of interest are below:
+	· Good coffee beans
+	· Publix brand butter
+	· Coconut Milk or Soy Milk
+	· Blueberries
+	· Paper towels
+	· Publix brand Toilet papers 
+	· Chicken or beef broth
+	· Pyrex containers
+	· Meats and produces
+Eventually my preferences can be updated and the tool can make recommendations if I want. 
+
+Text me at 954-995-5691 indicating which store and BOGO items. Include BOGO items that are only healthy.
+
+For now I am the only user and the application will be an agent for my use. Eventually, I may make the app available for other users on a website.
+
+Platform: 
+Web app for now. No CLI - this has to have a gui interface that is intuitive and easy to use. I don't know what single or mulitiple-tenant accounts means. 
+
+MVP: 
+Simple web site with GUI that is easy to use and allows me to find the best deals near me for BOGO or sales on groceries. For now MVP is proof-of-concept for a single user. Later it might become a monetized multi-user application. 
+Top features:
+- Find which stores are near me that have the best deals
+- Find which items are on sale or bogo deals
+- Report back to me immediately or regularly with the best available deals (via email or on the website with a downloadable/printable report or by text with a shopping list)
+
+Data & Integrations
+- not sure what makes sense here for MVP... but: 
+- Store my preferences and user information? maybe
+- Store my favorites or previous deals found? maybe
+- no must-not haves for v1 for now
+- Stack:
+    - Not sure what integrations make sense for MVP. Eventually, integrations with walmart or instacart or other shopping services might be useful (to create a cart or even place the order). Not sure what is possible. For now this will be just for me -  a one person app. But might be a product with more bells and whistles later. 
+    - Email or text integration might be useful to send me the shopping results. 
+
+Auth & Users
+- not for MVP for me as single user. When we grow to multi-user app then yes, password logins will be needed maybe with google or apple connect by options.  
+
+UI/UX
+- We can explore different UI/UX looks & feels. But I don't have a style or design in mind. Attractive and easy to learn to use. 
+- No dark mode needed for now. 
+
+Tech stack preferences
+- You should recommend this for me. I am not a software engineer but have some programming experience. No web design/development experience. Python is preferred language. 
+- Running realtime is fine for MVP. Later background tasks (agentic scheduled runs) might be a feature. 
+- The tech stack should be modern and familiar for web site design/development and maintainable. An experienced web developer should immediately recognize the tech stack. 
+
+DevOps
+- You should recommend this for me. I do not know about devops. We can add CI/CD and github maintainence later. 
+
+Quality
+- You should recommend what is necessary for this. Lint checks should be used to minimize my debugging - again I am not a sw engineer. Modular and maintainable code will be preferred. 
+
+Compliance
+- no concerns here. 
+
+Monitization
+- Not for MVP for now. We will add monetization once the app is running and working well (same as multi-user features.) 
+
+Timeline
+- MVP within one day of work with Cursor. 
+- Work style: Cursor guided development based on my limited programming skills and experience. You will need to ask clarifying questions as we go and build it out steadily as we add features and capabilities. 
+
+Assets:
+We will need a domain name. It is not chosen yet. Same for branding. Let's get basic functionality running with UI/UX refinement as a next step. Produce modern production-ready stack and scaffold and get to user-acceptance test ready app for me/single user with the knowledge that we may monetize the app and build out features for multi-user productization. 
+
+Additional Technical Clarifications
+
+Data Sources:
+- No preferences - web scraping for Publix or Walmart or other grocery shopping/delivery services is fine. If the API is available we can include that as a method if it does not add technical difficulties. 
+- no manual data entry for MVP testing ... not sure how that would work. In user acceptance testing (UAT),I will validate the results found by the app and use that to inform you of updates/improvements that are needed. 
+- If there are third-party grocery deal aggregators, I'm not aware of them. Let me know and we can decide if that makes sense to use for a data source. 
+
+Location & stores:
+- Location based on where I live or am residing (eg if I'm on vacation in an air bnb and want to find shopping alternatives near me with good deals but I don't know the area). 
+- Include Publix for initial validation and we will add other grocery chains as appropriate. We can eventually use the same locations that instacart uses based on my location. 
+- distance from my location should be an input and we can auto-detect stores based on that. But someone in Alaska or New York might not have Publix. 
+
+- Email frequency - user selectable through the UI
+ - Default will be real time results. Background scheduling will be a user selectable feature. 
+ - Text notifications - same as email - user selectable. 
+ - Scheduling - user selectable, default is real time / one-off search. 
+
+ Deal Criteria
+ - BOGO items only as default, but sale items / deals can be included based on user preferences. 
+ - Healthy choice options and typical shopping list type items can be user selectable also. Again, eventually the program and store and make recommendations based on user history. But for MVP this is not needed. Just offer the choice. 
+
+ - No price thresholds for MVP
+
+ - I depend on you to make the best choices for the tech stack. 
+
+

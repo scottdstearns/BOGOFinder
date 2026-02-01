@@ -1,0 +1,31 @@
+# Core FastAPI stack
+fastapi>=0.104.1
+uvicorn[standard]>=0.24.0
+pydantic[email]>=2.8.0
+pydantic-settings>=2.0.0
+sqlalchemy>=2.0.23
+python-multipart>=0.0.6
+python-dotenv>=1.0.0
+
+# Web scraping
+requests>=2.31.0
+beautifulsoup4>=4.12.2
+
+# Notifications
+sendgrid>=6.10.0
+twilio>=8.10.0
+
+# Email SMTP
+aiosmtplib>=3.0.0
+
+# Location services
+geopy>=2.4.0
+
+# File handling
+aiofiles>=23.2.1
+
+# Testing
+pytest>=7.4.3
+pytest-asyncio>=0.21.1
+httpx>=0.25.2
+
